@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Reethi ❤️</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<!-- Embedded CSS -->
+<style>
+/* ===========================
+   GOOGLE STYLE RESET
+=========================== */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#070707;
+overflow-x:hidden;
+color:white;
+}
+
+/* ===========================
+BACKGROUND
+=========================== */
+#bg{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-3;
+}
+
+.gradient{
+position:fixed;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at 20% 20%, rgba(255,130,170,.18), transparent 45%),
+radial-gradient(circle at 80% 30%, rgba(120,170,255,.18), transparent 45%),
+radial-gradient(circle at 50% 90%, rgba(255,210,160,.18), transparent 40%);
+animation:bgMove 18s ease infinite;
+z-index:-2;
+filter:blur(70px);
+}
+
+@keyframes bgMove{
+0%{
+transform:translateY(0px) scale(1);
+}
+50%{
+transform:translateY(-60px) scale(1.15);
+}
+100%{
+transform:translateY(0px) scale(1);
+}
+}
+
+/* ===========================
+HERO
+=========================== */
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px;
+}
+
+.glass-card{
+width:min(90%,700px);
+padding:70px;
+border-radius:35px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+-webkit-backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,.15);
+box-shadow: 0 25px 60px rgba(0,0,0,.35), inset 0 0 0 1px rgba(255,255,255,.06);
+text-align:center;
+transition:.5s;
+}
+
+.glass-card:hover{
+transform:translateY(-10px);
+box-shadow: 0 45px 80px rgba(0,0,0,.45);
+}
+
+.small-text{
+letter-spacing:4px;
+text-transform:uppercase;
+font-size:13px;
+opacity:.7;
+margin-bottom:25px;
+}
+
+h1{
+font-family:'Playfair Display',serif;
+font-size:70px;
+font-weight:700;
+line-height:1.1;
+margin-bottom:25px;
+}
+
+h1 span{
+display:block;
+margin-top:15px;
+background:linear-gradient(90deg, #ffffff, #ffd2e5, #ffffff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.subtitle{
+font-size:20px;
+line-height:1.8;
+opacity:.85;
+max-width:520px;
+margin:auto;
+margin-bottom:45px;
+}
+
+/* ===========================
+BUTTON
+=========================== */
+button{
+padding:18px 45px;
+font-size:17px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+background:white;
+color:black;
+font-weight:600;
+transition:.35s;
+}
+
+button:hover{
+transform:translateY(-5px) scale(1.04);
+box-shadow: 0 20px 50px rgba(255,255,255,.25);
+}
+
+/* ===========================
+SECTION
+=========================== */
+section{
+padding:120px 8%;
+}
+
+/* ===========================
+LETTER
+=========================== */
+#letter{
+display:flex;
+justify-content:center;
+}
+
+.paper{
+width:min(850px,100%);
+background:white;
+color:#222;
+padding:70px;
+border-radius:30px;
+box-shadow: 0 30px 80px rgba(0,0,0,.35);
+}
+
+.paper h2{
+font-family:'Great Vibes',cursive;
+font-size:60px;
+margin-bottom:40px;
+color:#ff4f7b;
+}
+
+.paper p{
+font-size:20px;
+line-height:2;
+margin-bottom:15px;
+}
+
+.paper h3{
+margin-top:50px;
+font-family:'Great Vibes',cursive;
+font-size:45px;
+text-align:right;
+}
+
+/* ===========================
+MOBILE
+=========================== */
+@media(max-width:768px){
+.glass-card{
+padding:40px 25px;
+}
+h1{
+font-size:45px;
+}
+.subtitle{
+font-size:17px;
+}
+.paper{
+padding:35px;
+}
+.paper h2{
+font-size:45px;
+}
+.paper p{
+font-size:17px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ThreeJS Background -->
+<div id="bg"></div>
+
+<!-- Floating Gradient -->
+<div class="gradient"></div>
+
+<!-- Hero -->
+<section class="hero">
+<div class="glass-card">
+<p class="small-text">A little surprise...</p>
+<h1>For <span>Reethi ❤️</span></h1>
+<p class="subtitle">
+I know I forgot one special day...<br>
+But I never forgot<br>
+how special you are.
+</p>
+<button id="openLetter">Open</button>
+</div>
+</section>
+
+<!-- Letter -->
+<section id="letter">
+<div class="paper">
+<h2>Babyeee ❤️</h2>
+<p>Enikku ariyam njan nammade 5 month anniversary marannu.</p>
+<p>Athinu excuse onnum illa.</p>
+<p>Pakshe oru karyam mathram nee ariyanam.</p>
+<p>Ninne snehikkunnath njan orikkalum marannittilla.</p>
+<p>Ella divasavum ninte message wait cheyyunnath.</p>
+<p>Call cheyyunnath.</p>
+<p>Athokke ente divasathile happiest moments aanu.</p>
+<p>Sorry babyy ❤️</p>
+<p>I love you.</p>
+<h3>Love,<br>Roshan</h3>
+</div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery">
+<h2>Our Memories</h2>
+<div class="cards" style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center;">
+<div class="card" style="background: rgba(255,255,255,0.05); padding: 15px; border-radius: 15px; text-align: center;">
+<img src="IMG_2028.jpg" style="width: 200px; height: 200px; object-fit: cover; border-radius: 10px;">
+<p style="margin-top: 10px;">Rainy Day ❤️</p>
+</div>
+<div class="card" style="background: rgba(255,255,255,0.05); padding: 15px; border-radius: 15px; text-align: center;">
+<img src="IMG_1991.jpg" style="width: 200px; height: 200px; object-fit: cover; border-radius: 10px;">
+<p style="margin-top: 10px;">My Favourite Smile</p>
+</div>
+<div class="card" style="background: rgba(255,255,255,0.05); padding: 15px; border-radius: 15px; text-align: center;">
+<img src="IMG-20260306-WA0063.jpg" style="width: 200px; height: 200px; object-fit: cover; border-radius: 10px;">
+<p style="margin-top: 10px;">Our Favourite Picture</p>
+</div>
+<div class="card" style="background: rgba(255,255,255,0.05); padding: 15px; border-radius: 15px; text-align: center;">
+<img src="c9058ece-74a9-4241-87f9-6f7cb6634bb1.jpg" style="width: 200px; height: 200px; object-fit: cover; border-radius: 10px;">
+<p style="margin-top: 10px;">You Make Every Picture Beautiful</p>
+</div>
+</div>
+</section>
+
+<!-- Countdown -->
+<section id="countdown">
+<h2>Until Our One Year ❤️</h2>
+<div class="timer" style="display: flex; gap: 30px; justify-content: center; margin-top: 30px; font-size: 24px;">
+<div><span id="days">00</span><p style="font-size: 14px; opacity: 0.7;">Days</p></div>
+<div><span id="hours">00</span><p style="font-size: 14px; opacity: 0.7;">Hours</p></div>
+<div><span id="minutes">00</span><p style="font-size: 14px; opacity: 0.7;">Minutes</p></div>
+<div><span id="seconds">00</span><p style="font-size: 14px; opacity: 0.7;">Seconds</p></div>
+</div>
+</section>
+
+<!-- Surprise -->
+<section id="surprise" style="display: none; flex-direction: column; align-items: center; justify-content: center;">
+<h2>One Last Thing...</h2>
+<button id="yes" style="margin-top: 20px;">Yes ❤️</button>
+</section>
+
+<!-- Libraries -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<!-- Embedded JavaScript -->
+<script>
+// =========================
+// Smooth Scroll for Open Letter Button
+// =========================
+const openLetterBtn = document.getElementById("openLetter");
+const letterSection = document.getElementById("letter");
+
+if (openLetterBtn) {
+    openLetterBtn.addEventListener("click", () => {
+        letterSection.scrollIntoView({
+            behavior: "smooth"
+        });
+    });
+}
+
+// =========================
+// Countdown
+// =========================
+const target = new Date("March 4, 2027 00:00:00").getTime();
+
+setInterval(() => {
+    const now = new Date().getTime();
+    const distance = target - now;
+
+    if (distance > 0) {
+        const d = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const h = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const m = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const s = Math.floor((distance % (1000 * 60)) / 1000);
+
+        const daysEl = document.getElementById("days");
+        const hoursEl = document.getElementById("hours");
+        const minsEl = document.getElementById("minutes");
+        const secsEl = document.getElementById("seconds");
+
+        if (daysEl) daysEl.innerHTML = d;
+        if (hoursEl) hoursEl.innerHTML = h;
+        if (minsEl) minsEl.innerHTML = m;
+        if (secsEl) secsEl.innerHTML = s;
+    }
+}, 1000);
+
+// =========================
+// GSAP Animations
+// =========================
+if (typeof gsap !== 'undefined') {
+    gsap.from(".hero h1", {
+        y: 80,
+        opacity: 0,
+        duration: 1.5,
+        ease: "power3.out"
+    });
+
+    gsap.from(".hero .subtitle", {
+        delay: .5,
+        opacity: 0,
+        y: 40,
+        duration: 1.2
+    });
+}
+</script>
+
+</body>
+</html>
